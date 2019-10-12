@@ -1,5 +1,5 @@
 * [Inicio](Home)
-* [Vista funcional](VistaFuncional/VistaFuncional.md)
+* [Vista funcional](VistaFuncional/VistaFuncional)
   * [Zona de canales]()
   * [Zona de servicios de negocio]()
   * [Zona de back office]()
