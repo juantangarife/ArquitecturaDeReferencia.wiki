@@ -19,13 +19,13 @@ Adicional en el modelo se agrega una nueva propuesta de valor (VP2)  la cual tie
 
 A continuación se presentan las propuestas de valor de CPP utilizando el Business Model Canvas, donde los elementos en rojo hacen referencia a la nueva propuesta de valor, sus elementos relacionados y los elementos que fortalecen a la actual.
 
-![Business Canvas Model](imagenes/BusinessCanvasModel.png?)
+![Business Canvas Model](imagenes/BusinessCanvasModel.png?fecha=2019-10-12)
 
 ## Canvas empresarial
 Debido a la diferencia entre la nueva propuesta de valor y los cambios de la actual se realizaron dos “enterprise canvas” a muy alto nivel con eje en cada propuesta del BMC, para fundamentar la identificación de servicios propuestos en esta arquitectura de referencia se realizaron procesos de Back to front, Front to back, sobre las principales transacciones de ambos enterprise canvas y procesos de identificación tipo Bottom up y Top down sobre el BMC.
 
 ### VP1: Experiencia en abastecimiento
-![VP1: Experiencia en abastecimiento](imagenes/CanvasEmpresarialVP1.png?)
+![VP1: Experiencia en abastecimiento](imagenes/CanvasEmpresarialVP1.png?fecha=2019-10-12)
 
 ### VP2: Insights de sus productos y sus clientes
-![VP2: Insights de sus productos y sus clientes](imagenes/CanvasEmpresarialVP2.png?)
+![VP2: Insights de sus productos y sus clientes](imagenes/CanvasEmpresarialVP2.png?fecha=2019-10-12)
