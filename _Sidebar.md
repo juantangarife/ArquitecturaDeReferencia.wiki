@@ -1,4 +1,4 @@
-* [Inicio](Arquitectura-de-referencia-de-CCP)
+* [Inicio](Home)
 * [Vista funcional](Vista-funcional)
   * [Zona de canales](Zona-de-canales)
   * [Zona de servicios de negocio](Zona-de-servicios-de-negocio)

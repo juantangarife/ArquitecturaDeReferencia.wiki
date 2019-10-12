@@ -1,12 +1,14 @@
-# Propósito del documento
+# Arquitectura de referencia de CCP
+
+## Propósito del documento
 Este documento les permite a las partes entender técnicamente la propuesta de construcción de la solución del problema de CCP, esto se realiza a través de las diferentes vistas, cada una de las cuales ilustra un aspecto en particular. Se pretende de esta forma que el documento brinde una visión global y comprensible del diseño general.
 
-# Audiencia del documento
+## Audiencia del documento
 El público al que va dirigido este documento incluye a aquellas personas con conocimiento técnico en modelado de sistemas de información, arquitectura de hardware, arquitecturas de software y arquitecturas de solución
 
 El principal objetivo del documento es dar las guías para que los arquitectos de solución puedan implementar sus soluciones y estén alineados con el negocio
 
-# Modelo de negocio
+## Modelo de negocio
 El modelo de negocio actual de CPP se basa en la propuesta de valor (VP1) de la experiencia de abastecimiento que viven sus clientes del segmento de retailers a los cuales se les garantizan siempre la disponibilidad y stock de productos en tiempos de entrega inigualables, el modelo de negocio propuesto en este documento contempla elementos adicionales que fortalecen y elevan esta primera propuesta como:
 
 * Autoservicios para que los clientes realicen sus pedidos de forma autónoma sin la fuerza de ventas.
