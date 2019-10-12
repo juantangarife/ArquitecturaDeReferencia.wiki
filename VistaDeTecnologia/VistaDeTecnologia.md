@@ -1,1 +1,1 @@
-Welcome to the ArquitecturaDeReferencia wiki!
+## Vista de tecnología

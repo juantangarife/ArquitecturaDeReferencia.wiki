@@ -1,1 +1,1 @@
-Welcome to the ArquitecturaDeReferencia wiki!
+# Arquitectura de referencia de CCP
