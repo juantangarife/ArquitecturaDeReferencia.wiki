@@ -19,4 +19,4 @@ Adicional en el modelo se agrega una nueva propuesta de valor (VP2)  la cual tie
 
 A continuación se presentan las propuestas de valor de CPP utilizando el Business Model Canvas, donde los elementos en rojo hacen referencia a la nueva propuesta de valor, sus elementos relacionados y los elementos que fortalecen a la actual.
 
-![Business Canvas Model][imagenes/BusinessCanvasModel.png]
+![Business Canvas Model](imagenes/BusinessCanvasModel.png)
