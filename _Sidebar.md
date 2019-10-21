@@ -29,4 +29,4 @@
     * [Z3 - Zona de servicios de backoffice](Modelo-de-asociación-Z3-Servicios-de-backoffice)
     * [Z4 - Zona de servicios de soporte](Modelo-de-asociación-Z4-Servicios-de-soporte)
     * [Z5 - Zona de servicios de de datos](Modelo-de-asociación-Z5-Servicios-de-datos)
-  * [Selección tecnológica](Selección-tegnológica)
+  * [Selección tecnológica](Selección-tecnológica)
