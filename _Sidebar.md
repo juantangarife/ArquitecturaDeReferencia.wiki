@@ -1,4 +1,6 @@
 * [Inicio](Home)
+  * [Modelo de negocio](Home#modelo-de-negocio)
+  * [Canvas empresarial](Home#canvas-empresarial)
 * [Vista funcional](Vista-funcional)
   * [Zona de canales](Zona-de-canales)
   * [Zona de servicios de negocio](Zona-de-servicios-de-negocio)
