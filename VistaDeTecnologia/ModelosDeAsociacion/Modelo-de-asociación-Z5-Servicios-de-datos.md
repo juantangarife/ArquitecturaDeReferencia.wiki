@@ -11,4 +11,4 @@
 ![Modelo de asociación del servicio SRV-D-04: Presentación de datos en formato web](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-04.png)
 
 ### SRV-D-05: Almacenamiento de datos
-![Modelo de asociación del servicio SRV-D-05: Almacenamiento de datos](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-0.png)
+![Modelo de asociación del servicio SRV-D-05: Almacenamiento de datos](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-05.png)
