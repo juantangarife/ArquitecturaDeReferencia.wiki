@@ -14,7 +14,7 @@ Especifica los estándares y/o formatos permitidos en CCP para la transferencia 
     <tbody>
         <tr>
             <td>SOAP</td>
-            <td>[https://www.w3.org/TR/2000/NOTE-SOAP-20000508/](https://www.w3.org/TR/2000/NOTE-SOAP-20000508/)</td>
+            <td>https://www.w3.org/TR/2000/NOTE-SOAP-20000508/</td>
             <td>
                 Protocolo para el intercambio de información en un entorno descentralizado y distribuido basado en XML
             </td>
