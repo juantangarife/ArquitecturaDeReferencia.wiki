@@ -42,14 +42,6 @@ Usado directamente por marketing de CCP, para ayuda de organizar las visitas a c
 #### Suposiciones y limitaciones del servicio
 Uso de los clientes para la revisión de pedidos, ver productos, publicidad, ver facturas.
 
-### SRV-C-06: Insights
-#### Principales operaciones
-* Mostrar información analizada
-* Pagos de Insights
-* Actualizar mis datos
-#### Suposiciones y limitaciones del servicio
-Información relevante para el negocio, que sale a partir de las ventas a los clientes y con la información guardad en la base de datos.
-
 ### SRV-C-05: IoT Clientes
 #### Principales operaciones
 * Identificar productos en bodega del cliente
@@ -59,3 +51,11 @@ Información relevante para el negocio, que sale a partir de las ventas a los cl
 * Notificar inventario bajo de producto
 #### Suposiciones y limitaciones del servicio
 Sensa, Consolida y Recolecta el inventario por producto en las bodegas del cliente la cual es una zona geográfica relevante para el cliente por que se ejecuta un servicio en ella.
+
+### SRV-C-06: Insights
+#### Principales operaciones
+* Mostrar información analizada
+* Pagos de Insights
+* Actualizar mis datos
+#### Suposiciones y limitaciones del servicio
+Información relevante para el negocio, que sale a partir de las ventas a los clientes y con la información guardad en la base de datos.
