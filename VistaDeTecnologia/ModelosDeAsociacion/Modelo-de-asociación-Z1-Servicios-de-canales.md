@@ -4,6 +4,8 @@
 ### SRV-C-02: Contact center
 ![Modelo de asociación del servicio SRV-C-02: Contact center](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-02.png)
 
+Comentario: ¿Actualmente cuáles tecnologías soportan el contact center?
+
 ### SRV-C-03: Fuerza de ventas 
 ![Modelo de asociación del servicio SRV-C-03: Fuerza de ventas](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-03.png)
 
