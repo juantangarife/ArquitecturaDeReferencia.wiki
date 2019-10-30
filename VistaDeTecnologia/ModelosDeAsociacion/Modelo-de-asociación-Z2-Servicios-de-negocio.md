@@ -24,5 +24,7 @@
 ### SRV-N-06: Tableros de control
 ![Modelo de asociación del servicio SRV-N-06: Tableros de control](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-06.png)
 
+Comentario: ¿Actualmente cuáles tecnologías soportan los tableros de control?
+
 ### SRV-N-07: Data science
 ![Modelo de asociación del servicio SRV-N-07: Data science](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-07.png)
