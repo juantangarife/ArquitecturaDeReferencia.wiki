@@ -1,6 +1,8 @@
 ### SRV-D-01: Reportes
 ![Modelo de asociación del servicio SRV-D-01: Reportes](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-01.png)
 
+Comentario: ¿Actualmente cuáles tecnologías soportan el servicio de reportes?
+
 ### SRV-D-02: Business Intelligence
 ![Modelo de asociación del servicio SRV-D-02: Business Intelligence](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-02.png)
 
