@@ -1,10 +1,12 @@
+**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
+
 ### SRV-C-01: Recaudo
 ![Modelo de asociación del servicio SRV-C-01: Recaudo](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-01.png)
 
 ### SRV-C-02: Contact center
-![Modelo de asociación del servicio SRV-C-02: Contact center](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-02.png)
+![Modelo de asociación del servicio SRV-C-02: Contact center](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-02.png?fecha=2019-11-03)
 
-Comentario: ¿Actualmente cuáles tecnologías soportan el contact center?
+Actualmente de AWS Connect solo se utilizan las funcionalidades de Call Center
 
 ### SRV-C-03: Fuerza de ventas 
 ![Modelo de asociación del servicio SRV-C-03: Fuerza de ventas](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-03.png)
