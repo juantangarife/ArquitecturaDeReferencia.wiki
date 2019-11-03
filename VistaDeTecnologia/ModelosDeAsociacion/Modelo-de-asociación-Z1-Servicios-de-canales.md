@@ -1,4 +1,4 @@
-**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
+**Nota:** Las aplicaciones en rojo significan que serán implementadas en un futuro
 
 ### SRV-C-01: Recaudo
 ![Modelo de asociación del servicio SRV-C-01: Recaudo](imagenes/VistaTecnologica/ModeloAsociacion/Canales/SRV-C-01.png)

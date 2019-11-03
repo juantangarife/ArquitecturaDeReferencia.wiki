@@ -1,4 +1,4 @@
-**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
+**Nota:** Las aplicaciones en rojo significan que serán implementadas en un futuro
 
 ### SRV-D-01: Reportes
 ![Modelo de asociación del servicio SRV-D-01: Reportes](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-01.png?fecha=2019-11-03)

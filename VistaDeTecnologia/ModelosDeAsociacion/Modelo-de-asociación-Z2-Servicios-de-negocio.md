@@ -1,4 +1,4 @@
-**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
+**Nota:** Las aplicaciones en rojo significan que serán implementadas en un futuro
 
 ## SZ-2.1 Subzona de Comercialización de productos
 
