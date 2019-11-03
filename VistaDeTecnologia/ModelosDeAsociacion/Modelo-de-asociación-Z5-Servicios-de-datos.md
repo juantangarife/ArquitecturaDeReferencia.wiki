@@ -1,7 +1,7 @@
-### SRV-D-01: Reportes
-![Modelo de asociación del servicio SRV-D-01: Reportes](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-01.png)
+**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
 
-Comentario: ¿Actualmente cuáles tecnologías soportan el servicio de reportes?
+### SRV-D-01: Reportes
+![Modelo de asociación del servicio SRV-D-01: Reportes](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-01.png?fecha=2019-11-03)
 
 ### SRV-D-02: Business Intelligence
 ![Modelo de asociación del servicio SRV-D-02: Business Intelligence](imagenes/VistaTecnologica/ModeloAsociacion/Datos/SRV-D-02.png)
