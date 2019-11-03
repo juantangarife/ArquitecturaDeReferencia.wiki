@@ -24,7 +24,7 @@
 ## SZ-2.3 Subzona de Insights de negocio
 
 ### SRV-N-06: Tableros de control
-![Modelo de asociación del servicio SRV-N-06: Tableros de control](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-06.png)
+![Modelo de asociación del servicio SRV-N-06: Tableros de control](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-06.png?fecha=2019-11-03)
 
 Actualmente los tableros de control se encuentran configurados en Excel, actualizando la información directamente de las bases de datos y de reportes descargados de las aplicaciones
 
