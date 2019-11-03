@@ -1,3 +1,5 @@
+**Nota:**: Las aplicaciones en rojo significan que serán implementadas en un futuro
+
 ## SZ-2.1 Subzona de Comercialización de productos
 
 ### SRV-N-01: Fabricantes y Productos
@@ -24,7 +26,7 @@
 ### SRV-N-06: Tableros de control
 ![Modelo de asociación del servicio SRV-N-06: Tableros de control](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-06.png)
 
-Comentario: ¿Actualmente cuáles tecnologías soportan los tableros de control?
+Actualmente los tableros de control se encuentran configurados en Excel, actualizando la información directamente de las bases de datos y de reportes descargados de las aplicaciones
 
 ### SRV-N-07: Data science
 ![Modelo de asociación del servicio SRV-N-07: Data science](imagenes/VistaTecnologica/ModeloAsociacion/Negocio/SRV-N-07.png)
